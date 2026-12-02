@@ -1,0 +1,40 @@
+databaseChangeLog:
+  - changeSet:
+      id: 003-seed-more-books
+      author: markosemeshchuk
+      changes:
+        - insert:
+            tableName: books
+            columns:
+              - column: { name: id, valueNumeric: 21 }
+              - column: { name: title, value: "Жовтий князь" }
+              - column: { name: author, value: "Василь Барка" }
+              - column: { name: price, valueNumeric: 330.00 }
+              - column: { name: year, valueNumeric: 1963 }
+              - column: { name: cover_url, value: "/covers/misto.svg" }
+              - column: { name: description, value: "Роман про трагедію Голодомору 1932–1933 років." }
+              - column: { name: genre, value: "Роман" }
+        - insert:
+            tableName: books
+            columns:
+              - column: { name: id, valueNumeric: 22 }
+              - column: { name: title, value: "Мойсей" }
+              - column: { name: author, value: "Іван Франко" }
+              - column: { name: price, valueNumeric: 190.00 }
+              - column: { name: year, valueNumeric: 1905 }
+              - column: { name: cover_url, value: "/covers/kobzar.svg" }
+              - column: { name: description, value: "Філософська поема про провідника народу." }
+              - column: { name: genre, value: "Поезія" }
+        - insert:
+            tableName: books
+            columns:
+              - column: { name: id, valueNumeric: 23 }
+              - column: { name: title, value: "Intermezzo" }
+              - column: { name: author, value: "Михайло Коцюбинський" }
+              - column: { name: price, valueNumeric: 160.00 }
+              - column: { name: year, valueNumeric: 1908 }
+              - column: { name: cover_url, value: "/covers/tini.svg" }
+              - column: { name: description, value: "Імпресіоністична новела про відновлення душевних сил." }
+              - column: { name: genre, value: "Проза" }
+        - sql:
+            sql: "ALTER TABLE books ALTER COLUMN id RESTART WITH 24"

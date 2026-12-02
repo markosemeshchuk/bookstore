@@ -1,0 +1,227 @@
+databaseChangeLog:
+  - changeSet:
+      id: 002-seed-books
+      author: markosemeshchuk
+      changes:
+        - insert:
+            tableName: books
+            columns:
+              - column: { name: id, valueNumeric: 1 }
+              - column: { name: title, value: "Кобзар" }
+              - column: { name: author, value: "Тарас Шевченко" }
+              - column: { name: price, valueNumeric: 250.00 }
+              - column: { name: year, valueNumeric: 1840 }
+              - column: { name: cover_url, value: "/covers/kobzar.svg" }
+              - column: { name: description, value: "Збірка поетичних творів." }
+              - column: { name: genre, value: "Поезія" }
+        - insert:
+            tableName: books
+            columns:
+              - column: { name: id, valueNumeric: 2 }
+              - column: { name: title, value: "Тіні забутих предків" }
+              - column: { name: author, value: "Михайло Коцюбинський" }
+              - column: { name: price, valueNumeric: 310.50 }
+              - column: { name: year, valueNumeric: 1911 }
+              - column: { name: cover_url, value: "/covers/tini.svg" }
+              - column: { name: description, value: "Повість про кохання, традиції та гуцульське життя." }
+              - column: { name: genre, value: "Проза" }
+        - insert:
+            tableName: books
+            columns:
+              - column: { name: id, valueNumeric: 3 }
+              - column: { name: title, value: "Захар Беркут" }
+              - column: { name: author, value: "Іван Франко" }
+              - column: { name: price, valueNumeric: 280.00 }
+              - column: { name: year, valueNumeric: 1883 }
+              - column: { name: cover_url, value: "/covers/zakhar.svg" }
+              - column: { name: description, value: "Історичне оповідання про боротьбу карпатських гуцулів із монголо-татарами." }
+              - column: { name: genre, value: "Історичний роман" }
+        - insert:
+            tableName: books
+            columns:
+              - column: { name: id, valueNumeric: 4 }
+              - column: { name: title, value: "Лісова пісня" }
+              - column: { name: author, value: "Леся Українка" }
+              - column: { name: price, valueNumeric: 199.90 }
+              - column: { name: year, valueNumeric: 1911 }
+              - column: { name: cover_url, value: "/covers/lisova.svg" }
+              - column: { name: description, value: "Драма-феєрія про Мавку, Лукаша та світ лісу." }
+              - column: { name: genre, value: "Драма" }
+        - insert:
+            tableName: books
+            columns:
+              - column: { name: id, valueNumeric: 5 }
+              - column: { name: title, value: "Місто" }
+              - column: { name: author, value: "Валер'ян Підмогильний" }
+              - column: { name: price, valueNumeric: 399.00 }
+              - column: { name: year, valueNumeric: 1928 }
+              - column: { name: cover_url, value: "/covers/misto.svg" }
+              - column: { name: description, value: "Роман про молодого лікаря та життя Києва 1920-х років." }
+              - column: { name: genre, value: "Роман" }
+        - insert:
+            tableName: books
+            columns:
+              - column: { name: id, valueNumeric: 6 }
+              - column: { name: title, value: "Тигролови" }
+              - column: { name: author, value: "Іван Багряний" }
+              - column: { name: price, valueNumeric: 320.00 }
+              - column: { name: year, valueNumeric: 1944 }
+              - column: { name: cover_url, value: "/covers/zakhar.svg" }
+              - column: { name: description, value: "Пригодницький роман про боротьбу за свободу в тайзі." }
+              - column: { name: genre, value: "Роман" }
+        - insert:
+            tableName: books
+            columns:
+              - column: { name: id, valueNumeric: 7 }
+              - column: { name: title, value: "Кайдашева сім'я" }
+              - column: { name: author, value: "Іван Нечуй-Левицький" }
+              - column: { name: price, valueNumeric: 210.00 }
+              - column: { name: year, valueNumeric: 1879 }
+              - column: { name: cover_url, value: "/covers/tini.svg" }
+              - column: { name: description, value: "Соціально-побутова повість про життя українського села." }
+              - column: { name: genre, value: "Проза" }
+        - insert:
+            tableName: books
+            columns:
+              - column: { name: id, valueNumeric: 8 }
+              - column: { name: title, value: "Хіба ревуть воли, як ясла повні?" }
+              - column: { name: author, value: "Панас Мирний" }
+              - column: { name: price, valueNumeric: 340.00 }
+              - column: { name: year, valueNumeric: 1880 }
+              - column: { name: cover_url, value: "/covers/misto.svg" }
+              - column: { name: description, value: "Соціально-психологічний роман про долю Чіпки Вареника." }
+              - column: { name: genre, value: "Роман" }
+        - insert:
+            tableName: books
+            columns:
+              - column: { name: id, valueNumeric: 9 }
+              - column: { name: title, value: "Енеїда" }
+              - column: { name: author, value: "Іван Котляревський" }
+              - column: { name: price, valueNumeric: 270.00 }
+              - column: { name: year, valueNumeric: 1798 }
+              - column: { name: cover_url, value: "/covers/kobzar.svg" }
+              - column: { name: description, value: "Бурлескно-травестійна поема, перший твір нової української літератури." }
+              - column: { name: genre, value: "Поезія" }
+        - insert:
+            tableName: books
+            columns:
+              - column: { name: id, valueNumeric: 10 }
+              - column: { name: title, value: "Сад Гетсиманський" }
+              - column: { name: author, value: "Іван Багряний" }
+              - column: { name: price, valueNumeric: 360.00 }
+              - column: { name: year, valueNumeric: 1950 }
+              - column: { name: cover_url, value: "/covers/misto.svg" }
+              - column: { name: description, value: "Роман про незламність людського духу в часи репресій." }
+              - column: { name: genre, value: "Роман" }
+        - insert:
+            tableName: books
+            columns:
+              - column: { name: id, valueNumeric: 11 }
+              - column: { name: title, value: "Маруся Чурай" }
+              - column: { name: author, value: "Ліна Костенко" }
+              - column: { name: price, valueNumeric: 295.00 }
+              - column: { name: year, valueNumeric: 1979 }
+              - column: { name: cover_url, value: "/covers/kobzar.svg" }
+              - column: { name: description, value: "Історичний роман у віршах про легендарну поетесу." }
+              - column: { name: genre, value: "Поезія" }
+        - insert:
+            tableName: books
+            columns:
+              - column: { name: id, valueNumeric: 12 }
+              - column: { name: title, value: "Чорна рада" }
+              - column: { name: author, value: "Пантелеймон Куліш" }
+              - column: { name: price, valueNumeric: 245.00 }
+              - column: { name: year, valueNumeric: 1857 }
+              - column: { name: cover_url, value: "/covers/zakhar.svg" }
+              - column: { name: description, value: "Перший український історичний роман про події Руїни." }
+              - column: { name: genre, value: "Історичний роман" }
+        - insert:
+            tableName: books
+            columns:
+              - column: { name: id, valueNumeric: 13 }
+              - column: { name: title, value: "Земля" }
+              - column: { name: author, value: "Ольга Кобилянська" }
+              - column: { name: price, valueNumeric: 230.00 }
+              - column: { name: year, valueNumeric: 1902 }
+              - column: { name: cover_url, value: "/covers/tini.svg" }
+              - column: { name: description, value: "Соціально-психологічна повість про владу землі над людиною." }
+              - column: { name: genre, value: "Проза" }
+        - insert:
+            tableName: books
+            columns:
+              - column: { name: id, valueNumeric: 14 }
+              - column: { name: title, value: "Федько-халамидник" }
+              - column: { name: author, value: "Володимир Винниченко" }
+              - column: { name: price, valueNumeric: 165.00 }
+              - column: { name: year, valueNumeric: 1912 }
+              - column: { name: cover_url, value: "/covers/tini.svg" }
+              - column: { name: description, value: "Оповідання про чесність, сміливість і дружбу." }
+              - column: { name: genre, value: "Проза" }
+        - insert:
+            tableName: books
+            columns:
+              - column: { name: id, valueNumeric: 15 }
+              - column: { name: title, value: "Бояриня" }
+              - column: { name: author, value: "Леся Українка" }
+              - column: { name: price, valueNumeric: 185.00 }
+              - column: { name: year, valueNumeric: 1914 }
+              - column: { name: cover_url, value: "/covers/lisova.svg" }
+              - column: { name: description, value: "Драматична поема про гідність та любов до батьківщини." }
+              - column: { name: genre, value: "Драма" }
+        - insert:
+            tableName: books
+            columns:
+              - column: { name: id, valueNumeric: 16 }
+              - column: { name: title, value: "Я (Романтика)" }
+              - column: { name: author, value: "Микола Хвильовий" }
+              - column: { name: price, valueNumeric: 220.00 }
+              - column: { name: year, valueNumeric: 1924 }
+              - column: { name: cover_url, value: "/covers/misto.svg" }
+              - column: { name: description, value: "Новела про внутрішній розкол людини між обов'язком і людяністю." }
+              - column: { name: genre, value: "Проза" }
+        - insert:
+            tableName: books
+            columns:
+              - column: { name: id, valueNumeric: 17 }
+              - column: { name: title, value: "Зачарована Десна" }
+              - column: { name: author, value: "Олександр Довженко" }
+              - column: { name: price, valueNumeric: 215.00 }
+              - column: { name: year, valueNumeric: 1956 }
+              - column: { name: cover_url, value: "/covers/tini.svg" }
+              - column: { name: description, value: "Кіноповість-спогад про дитинство та красу рідного краю." }
+              - column: { name: genre, value: "Проза" }
+        - insert:
+            tableName: books
+            columns:
+              - column: { name: id, valueNumeric: 18 }
+              - column: { name: title, value: "Сто тисяч" }
+              - column: { name: author, value: "Іван Карпенко-Карий" }
+              - column: { name: price, valueNumeric: 175.00 }
+              - column: { name: year, valueNumeric: 1890 }
+              - column: { name: cover_url, value: "/covers/lisova.svg" }
+              - column: { name: description, value: "Сатирична комедія про жадібність і прагнення легкої наживи." }
+              - column: { name: genre, value: "Драма" }
+        - insert:
+            tableName: books
+            columns:
+              - column: { name: id, valueNumeric: 19 }
+              - column: { name: title, value: "Сонячна машина" }
+              - column: { name: author, value: "Володимир Винниченко" }
+              - column: { name: price, valueNumeric: 420.00 }
+              - column: { name: year, valueNumeric: 1928 }
+              - column: { name: cover_url, value: "/covers/misto.svg" }
+              - column: { name: description, value: "Перший український науково-фантастичний роман." }
+              - column: { name: genre, value: "Роман" }
+        - insert:
+            tableName: books
+            columns:
+              - column: { name: id, valueNumeric: 20 }
+              - column: { name: title, value: "Палімпсести" }
+              - column: { name: author, value: "Василь Стус" }
+              - column: { name: price, valueNumeric: 290.00 }
+              - column: { name: year, valueNumeric: 1986 }
+              - column: { name: cover_url, value: "/covers/kobzar.svg" }
+              - column: { name: description, value: "Збірка поезій про внутрішню свободу та стійкість." }
+              - column: { name: genre, value: "Поезія" }
+        - sql:
+            sql: "ALTER TABLE books ALTER COLUMN id RESTART WITH 21"
